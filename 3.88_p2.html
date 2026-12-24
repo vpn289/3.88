@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Три восемьдесят восемь — Сцена II</title>
+  <style>
+    :root {
+      --bg-color: #0d0b09;
+      --surface-color: #16130f;
+      --text-main: #dfd6c7;
+      --text-muted: #8e8372;
+      --accent-amber: #e69d35;
+      --accent-rust: #a85632;
+      --accent-green: #8fa876;
+      --border-color: #2b241c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-rust), var(--accent-amber));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f7f1e6;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--border-color);
+      color: #f4ede1;
+    }
+
+    .telemetry-readout {
+      margin: 1.5rem 0;
+      padding: 1rem 1.35rem;
+      background-color: #0e0c09;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--accent-green);
+    }
+
+    .telemetry-inline {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.9rem;
+      color: var(--accent-amber);
+      background-color: rgba(230, 157, 53, 0.08);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-amber);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Три восемьдесят восемь &middot; Сцена II</span>
+      <h1>Сдвиг</h1>
+      <div class="meta-bar">
+        <span>Локация: Депо «Киллэр-4» (ВЭО)</span>
+        <span>Сектор: Рубка управления</span>
+      </div>
+    </header>
+
+    <article>
+      <p>Дорога от третьего агрояруса до рубки управления занимала три минуты ходьбы вдоль переходного тамбура, но сегодня коридор вытянулся и поплыл.</p>
+
+      <p>В мутном, горячечном полузабытьи металлические стены вдруг просели, набухли сыростью, и под сапогами словно хлюпнула жижа. Патрику почудился длинный, вязко-скользкий от навоза проход старого свинарника в Голуэе &mdash; с густым, стоячим туманом под стропилами, кислым духом прелой подстилки и глухими, нечленораздельными звуками в темноте: то ли тяжёлым сонным пыхтением за перегородкой, то ли мокрым чавканьем в корыте.</p>
+
+      <p>Он шёл, вцепившись побелевшими пальцами в холодный поручень &mdash; единственный твёрдый якорь в этом расползающемся мире, &mdash; и с каждым шагом палуба под ногами чуть прогибалась, будто тонкий лёд на весеннем болоте. На стыках секций тускло горели дежурные плафоны; когда он проходил мимо, свет расплывался в глазах радужными, дрожащими кольцами, а тень от его плеча отставала на полсекунды и волочилась сзади, как привязанный мешок.</p>
+
+      <p>В горле стояла сухая, горькая вата. Хотелось пить &mdash; не той тёплой, отдающей пластиком воды из регенератора, а ледяной колодезной воды из-под холма, от которой ломит зубы.</p>
+
+      <p>Он толкнул герметичную дверь рубки и ввалился в полумрак.</p>
+
+      <p>Здесь пахло иначе &mdash; озоном, пылью и старым кофе, но сладковатый, приторный дух зерна всё равно тянулся за ним по пятам, словно прилип к подошвам.</p>
+
+      <p>За иллюминатором висела Земля &mdash; тусклый, мутный серп, невероятно далёкий и маленький, похожий на личинку майского жука. Депо висело почти в самой верхней точке орбиты, в тридцати пяти тысячах километров от дома, и медленно проворачивалось вокруг своей оси, унося этот серп за край толстой стальной рамы, чтобы через несколько секунд выкатить его снова с другой стороны.</p>
+
+      <p>Патрик опустился в кресло оператора и уставился на панель контура стабилизации.</p>
+
+      <p>Цифры на дисплее плыли. Зелёные столбики телеметрии расходились в стороны, как отражения фонарей в мокрой мостовой, а потом снова сползались в кучу.</p>
+
+      <div class="telemetry-readout">
+        Угловая скорость: 3,42 об/мин<br>
+        Перегрузка на периферии: 0,33 g
+      </div>
+
+      <p>Всё в норме. Никаких красных флажков, ни одного аварийного писка.</p>
+
+      <p>Но внутреннее ухо Патрика кричало об обратном. Едва он отпустил подлокотники, как кресло под ним мягко поплыло влево, а потом провалилось вниз &mdash; туда, где за обшивкой лежала чёрная пустота. Желудок подкатился к горлу. Патрик вцепился побелевшими, покалывающими пальцами в край пульта, ощущая, как его буквально отрывает от сиденья.</p>
+
+      <p class="dialogue">&mdash; Врёт... &mdash; прохрипел он в пустую рубку, сглатывая вязкую слюну. &mdash; Датчик врёт. Вязнет маховик...</p>
+
+      <p>В туманной, гудящей голове всё сложилось с пугающей, кристальной ясностью: депо теряет вращение. Искусственная тяжесть тает. Ещё немного &mdash; и вся эта многотонная махина начнёт кувыркаться в пустоте, стеллажи рухнут друг на друга, вода из поддонов разольётся мутным пузырём, а его самого швырнёт под свод, как тряпичную куклу.</p>
+
+      <p>Надо прибавить оборотов. Совсем чуть-чуть. Просто прижать палубу к ногам, чтобы мир перестал проваливаться.</p>
+
+      <p>Пальцы плохо слушались &mdash; кончики совсем онемели, будто чужие, деревянные. Патрик снял защитный колпачок с ручной коррекции маховиков, ввёл код допуска &mdash; со второго раза, перепутав две цифры в расплывающемся окошке, &mdash; и толкнул ползунок уставки вверх.</p>
+
+      <p>Не до упора. Всего на пару делений.</p>
+
+      <p>Где-то глубоко в недрах осевой балки глухо, утробно загудели разгонные двигатели маховиков, принимая нагрузку.</p>
+
+      <p><span class="telemetry-inline">3,42</span> медленно сменилось на <span class="telemetry-inline">3,65</span>. Затем на <span class="telemetry-inline">3,88</span>.</p>
+
+      <p>Перегрузка на дисплее ползла вверх: <span class="telemetry-inline">0,38 g</span>... <span class="telemetry-inline">0,41 g</span>...</p>
+
+      <p>Патрик тяжело откинулся на спинку кресла, закрывая глаза. Плечи приятно налились свинцом, подошвы сапог наконец-то плотно, надёжно вдавились в ребристый настил палубы. Провал под ногами исчез.</p>
+
+      <p class="dialogue">&mdash; Вот так... &mdash; выдохнул он с облегчением, чувствуя, как по лбу стекает холодный, липкий пот. &mdash; Так-то лучше.</p>
+
+      <p>Он ещё не знал, что прибавил всего пол-оборота в минуту &mdash; ровно столько, чтобы не сработала ни одна аварийная отсечка по перегрузке, но достаточно, чтобы при каждом повороте головы сила Кориолиса начала закручивать мир в тугую, тошнотворную воронку.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="scene-1.html">&larr; Сцена I. Медвяная роса</a>
+      <a href="scene-3.html">Сцена III. Воронка &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+
